@@ -244,6 +244,7 @@ The <action> type attribute can be add,update,fix,remove.
       <action type="add" dev="ggregory" due-to="Gary Gregory">Add Pack200CompressorInputStream.builder() and Builder; deprecate constructors with strategy or properties parameters.</action>
       <action type="add" dev="ggregory" due-to="Gary Gregory">Add Pack200CompressorInputStream.Builder.setMemoryLimitKiB(int) and apply the CompressorStreamFactory memory limit to the Pack200 JAR cache.</action>
       <action type="add" dev="ggregory" due-to="Gary Gregory">Add AbstractCompressorBuilder to share memory-limit configuration across the Pack200, XZ, and LZMA input stream builders.</action>
+      <action type="add" issue="COMPRESS-574" dev="ggregory" due-to="Nguyen Duc Anh Khoi">Add StoredZipArchive to write any byte range of a ZIP archive of stored entries on demand, for example to serve resumable downloads without a temporary file.</action>
       <!-- UPDATE -->
       <action type="update" dev="ggregory" due-to="Gary Gregory">Bump org.apache.commons:commons-parent from 85 to 107 #707, #752.</action>
       <action type="update" dev="ggregory" due-to="Gary Gregory">Bump org.apache.commons:commons-lang3 from 3.18.0 to 3.22.0.</action>
